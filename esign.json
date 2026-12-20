@@ -88,6 +88,18 @@
       "localizedDescription": "TiebaArc，未签名 IPA，全能签覆盖安装保留数据。",
       "size": 9621903,
       "type": 1
+    },
+    {
+      "name": "知乎--",
+      "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
+      "developerName": "huamurui",
+      "version": "0.10.3",
+      "versionDate": "2026-12-16",
+      "versionDescription": "知乎-- 0.10.3（第三方知乎客户端，iPhone Duo 全屏）",
+      "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
+      "localizedDescription": "知乎--，未签名 IPA，全能签覆盖安装保留数据。",
+      "size": 15361147,
+      "type": 1
     }
   ]
 }

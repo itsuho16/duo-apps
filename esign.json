@@ -1,0 +1,81 @@
+{
+  "name": "iPhone Duo 自签 App",
+  "identifier": "com.itsuho16.duo-apps",
+  "sourceURL": "https://raw.githubusercontent.com/itsuho16/duo-apps/main/esign.json",
+  "apps": [
+    {
+      "name": "Aidoku",
+      "bundleIdentifier": "app.aidoku.Aidoku",
+      "developerName": "Skitty",
+      "version": "0.9.1",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Aidoku 0.9.1（iPhone Duo 适配/全屏构建）",
+      "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+      "localizedDescription": "Aidoku，未签名 IPA，全能签覆盖安装保留数据。",
+      "size": 15039389,
+      "type": 1,
+      "iconURL": "https://aidoku.app/images/apple-touch-icon.png"
+    },
+    {
+      "name": "EhPanda",
+      "bundleIdentifier": "app.ehpanda",
+      "developerName": "EhPanda-Team",
+      "version": "3.1.0",
+      "versionDate": "2026-12-12",
+      "versionDescription": "EhPanda 3.1.0（iPhone Duo 适配/全屏构建）",
+      "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-GitHub.ipa",
+      "localizedDescription": "EhPanda，未签名 IPA，全能签覆盖安装保留数据。",
+      "size": 21045434,
+      "type": 1
+    },
+    {
+      "name": "Hana",
+      "bundleIdentifier": "sh.celia.hana",
+      "developerName": "celia-sh (Duo build by itsuho16)",
+      "version": "1.1.0",
+      "versionDate": "2026-12-20",
+      "versionDescription": "Hana 1.1.0（iPhone Duo 适配/全屏构建）",
+      "downloadURL": "https://github.com/itsuho16/Hana/releases/download/duo-build-3/Hana-iOS-1.1.0-45-unsigned.ipa",
+      "localizedDescription": "Hana，未签名 IPA，全能签覆盖安装保留数据。",
+      "size": 8269756,
+      "type": 1
+    },
+    {
+      "name": "Kazumi",
+      "bundleIdentifier": "com.example.kazumi",
+      "developerName": "Predidit",
+      "version": "2.5.0",
+      "versionDate": "2026-12-13",
+      "versionDescription": "Kazumi 2.5.0（iPhone Duo 适配/全屏构建）",
+      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
+      "localizedDescription": "Kazumi，未签名 IPA，全能签覆盖安装保留数据。",
+      "size": 30666036,
+      "type": 1
+    },
+    {
+      "name": "KikoFlu",
+      "bundleIdentifier": "com.meteor.kikoeruflutter",
+      "developerName": "pa-jesusf (Duo build by ShionjiArt)",
+      "version": "3.8.2",
+      "versionDate": "2026-12-20",
+      "versionDescription": "KikoFlu 3.8.2（iPhone Duo 适配/全屏构建）",
+      "downloadURL": "https://github.com/ShionjiArt/KikoFlu/releases/download/v3.8.2-duo.1013/KikoFlu_ios_3.8.2-duo.1013_20261220_2d29970_unsigned.ipa",
+      "localizedDescription": "KikoFlu，未签名 IPA，全能签覆盖安装保留数据。",
+      "size": 13649316,
+      "type": 1
+    },
+    {
+      "name": "uYouEnhanced",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "developerName": "arichornlover",
+      "version": "21.49.5",
+      "versionDate": "2026-12-16",
+      "versionDescription": "uYouEnhanced 21.49.5（iPhone Duo 适配/全屏构建）",
+      "downloadURL": "https://archive.org/download/YouTubeRebornPlus_19.10.5-4.2.6/yt-uYE-21495-306.ipa",
+      "localizedDescription": "uYouEnhanced，未签名 IPA，全能签覆盖安装保留数据。",
+      "size": 169707818,
+      "type": 1,
+      "iconURL": "https://raw.githubusercontent.com/arichornlover/uYouEnhanced/1314354bff6ef07aca60d7b9a77bd91a5f985ab4/Localizations/uYouPlus.bundle/AppIcons/AppIcon4.png"
+    }
+  ]
+}

@@ -100,6 +100,18 @@
       "localizedDescription": "知乎--，未签名 IPA，全能签覆盖安装保留数据。",
       "size": 15361147,
       "type": 1
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "bggRGjQaUbCoE (Duo build by itsuho16)",
+      "version": "2.2.1",
+      "versionDate": "2026-12-20",
+      "versionDescription": "PiliPlus 2.2.1（第三方B站客户端，iPhone Duo 全屏构建，iOS 27.3 SDK）",
+      "downloadURL": "https://github.com/itsuho16/PiliPlus/releases/download/duo-build-3/PiliPlus_ios_2.2.1+5692-duo.ipa",
+      "localizedDescription": "PiliPlus，未签名 IPA，全能签覆盖安装保留数据。",
+      "size": 25089304,
+      "type": 1
     }
   ]
 }

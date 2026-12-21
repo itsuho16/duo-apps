@@ -116,13 +116,13 @@
     {
       "name": "PixAP",
       "bundleIdentifier": "com.duke486.pixez.ipad",
-      "version": "2.4.3",
-      "versionDate": "2026-12-19T17:20:32+00:00",
-      "versionDescription": "PixAP 2.4.3，iOS 27.3 SDK 编译，iPhone Duo 全屏。纯 Swift 原生 Pixiv 第三方客户端，无广告，中文界面。",
-      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.3/PixAP-iOS.ipa",
+      "version": "2.4.4",
+      "versionDate": "2026-12-21",
+      "versionDescription": "PixAP 2.4.4，iOS 27.2 SDK 编译，iPhone Duo 全屏。修复 Duo 展开后白屏、详情展开返回位置丢失，优化横向展开布局。",
+      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.4/PixAP-iOS.ipa",
       "localizedDescription": "开源 Pixiv 第三方客户端，适配 iPhone Duo。",
       "iconURL": "https://raw.githubusercontent.com/Duke486/PixAP/main/docs/icon.png",
-      "size": 17129605
+      "size": 17240268
     }
   ]
 }

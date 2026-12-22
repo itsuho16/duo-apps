@@ -135,6 +135,18 @@
       "localizedDescription": "Swiftlili，未签名 IPA，全能签覆盖安装保留数据。",
       "size": 7694770,
       "type": 1
+    },
+    {
+      "name": "Cloudn",
+      "bundleIdentifier": "com.mengangs.Cloudn",
+      "developerName": "mengangs (Duo build by itsuho16)",
+      "version": "1.4.2",
+      "versionDate": "2026-12-22",
+      "versionDescription": "Cloudn 1.4.2（链接解析下载/网盘，iPhone Duo 全屏构建，iOS 27.3 SDK）",
+      "downloadURL": "https://github.com/itsuho16/Cloudn/releases/download/duo-build-1/Cloudn-1.4.2-duo.ipa",
+      "localizedDescription": "Cloudn，未签名 IPA，全能签覆盖安装保留数据。",
+      "size": 8899618,
+      "type": 1
     }
   ]
 }

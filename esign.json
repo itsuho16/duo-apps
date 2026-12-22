@@ -147,6 +147,19 @@
       "localizedDescription": "Cloudn，未签名 IPA，全能签覆盖安装保留数据。",
       "size": 8899618,
       "type": 1
+    },
+    {
+      "name": "SwiftPili",
+      "bundleIdentifier": "com.swiftpili.app",
+      "developerName": "haikiseven",
+      "version": "1.1.0",
+      "versionDate": "2026-12-21",
+      "versionDescription": "SwiftPili 1.1.0-rc3（原生第三方B站，SponsorBlock/AI总结/离线下载，iPhone Duo 适配，iOS 27.1 SDK）",
+      "downloadURL": "https://github.com/haikiseven/SwiftPili/releases/download/v1.1.0-rc3/SwiftPili-v1.1.0-rc3.ipa",
+      "localizedDescription": "SwiftPili，未签名 IPA，全能签覆盖安装保留数据。",
+      "iconURL": "https://raw.githubusercontent.com/haikiseven/SwiftPili/main/docs/images/app-icon.png",
+      "size": 70859111,
+      "type": 1
     }
   ]
 }

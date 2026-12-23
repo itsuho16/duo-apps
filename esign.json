@@ -81,12 +81,12 @@
       "name": "TiebaArc",
       "bundleIdentifier": "com.tieba.arc",
       "developerName": "Tesget512",
-      "version": "1.1.9",
-      "versionDate": "2026-12-10",
-      "versionDescription": "TiebaArc 1.1.9（第三方百度贴吧客户端，iPhone Duo 全屏）",
-      "downloadURL": "https://github.com/Tesget512/TiebaArc/releases/download/1.1.9/TiebaArc-1.1.9-adhoc.ipa",
+      "version": "1.2.0",
+      "versionDate": "2026-12-22",
+      "versionDescription": "TiebaArc 1.2.0（第三方百度贴吧客户端，iPhone Duo 全屏，iOS 27.3 SDK）",
+      "downloadURL": "https://github.com/Tesget512/TiebaArc/releases/download/1.2.0/TiebaArc-1.2.0-adhoc.ipa",
       "localizedDescription": "TiebaArc，未签名 IPA，全能签覆盖安装保留数据。",
-      "size": 9621903,
+      "size": 9683251,
       "type": 1
     },
     {
@@ -116,24 +116,24 @@
     {
       "name": "PixAP",
       "bundleIdentifier": "com.duke486.pixez.ipad",
-      "version": "2.4.4",
-      "versionDate": "2026-12-21",
-      "versionDescription": "PixAP 2.4.4，iOS 27.2 SDK 编译，iPhone Duo 全屏。修复 Duo 展开后白屏、详情展开返回位置丢失，优化横向展开布局。",
-      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v2.4.4/PixAP-iOS.ipa",
+      "version": "3.0.0",
+      "versionDate": "2026-12-22",
+      "versionDescription": "PixAP 3.0.0，iOS 27.2 SDK 编译，iPhone Duo 全屏。全新导航、继续阅读、榜单自定义、收藏本地标签、AI翻译设置重整。",
+      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.0/PixAP-iOS.ipa",
       "localizedDescription": "开源 Pixiv 第三方客户端，适配 iPhone Duo。",
       "iconURL": "https://raw.githubusercontent.com/Duke486/PixAP/main/docs/icon.png",
-      "size": 17240268
+      "size": 18336024
     },
     {
       "name": "Swiftlili",
       "bundleIdentifier": "life.vae.Swiftlili",
       "developerName": "un1dea",
-      "version": "2.1.1",
-      "versionDate": "2026-12-21",
-      "versionDescription": "Swiftlili 2.1.1（原生第三方B站客户端，明确适配 iPhone Duo，iOS 27.3 SDK）",
-      "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.1.1/Swiftlili-2.1.1-iOS.ipa",
+      "version": "2.1.2",
+      "versionDate": "2026-12-22",
+      "versionDescription": "Swiftlili 2.1.2（原生第三方B站，iPhone Duo 全屏，iOS 27.3 SDK）。弹幕点赞/复制、高赞火焰、继续观看、Duo 视频页布局优化。",
+      "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.1.2/Swiftlili-2.1.2-iOS.ipa",
       "localizedDescription": "Swiftlili，未签名 IPA，全能签覆盖安装保留数据。",
-      "size": 7694770,
+      "size": 7897404,
       "type": 1
     },
     {

@@ -160,6 +160,19 @@
       "iconURL": "https://raw.githubusercontent.com/haikiseven/SwiftPili/main/docs/images/app-icon.png",
       "size": 71287794,
       "type": 1
+    },
+    {
+      "name": "果多",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "81199000",
+      "version": "2.2",
+      "versionDate": "2026-12-25",
+      "versionDescription": "果多 2.2（红果短剧第三方客户端，iOS 27.3 SDK，适配 iPhone Duo 折叠屏）",
+      "downloadURL": "https://dl.oneduo.app/guoduo/v2.2/GuoDuo-2.2-unsigned.ipa",
+      "localizedDescription": "果多：开源免费红果短剧客户端，竖滑追剧、弹幕、半折布局。未签名 IPA，全能签覆盖安装保留数据。",
+      "size": 16519079,
+      "type": 1,
+      "iconURL": "https://dl.oneduo.app/guoduo/app-icon.png"
     }
   ]
 }

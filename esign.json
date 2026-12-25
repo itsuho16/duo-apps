@@ -116,13 +116,13 @@
     {
       "name": "PixAP",
       "bundleIdentifier": "com.duke486.pixez.ipad",
-      "version": "3.0.0",
-      "versionDate": "2026-12-22",
-      "versionDescription": "PixAP 3.0.0，iOS 27.2 SDK 编译，iPhone Duo 全屏。全新导航、继续阅读、榜单自定义、收藏本地标签、AI翻译设置重整。",
-      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.0/PixAP-iOS.ipa",
+      "version": "3.0.1",
+      "versionDate": "2026-12-24",
+      "versionDescription": "PixAP 3.0.1，iOS 27.2 SDK 编译，iPhone Duo 全屏。节日装饰、小说批量段落翻译升级、评论按发言者/关键词屏蔽，修复转场与榜单排序等问题。",
+      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.1/PixAP-iOS.ipa",
       "localizedDescription": "开源 Pixiv 第三方客户端，适配 iPhone Duo。",
       "iconURL": "https://raw.githubusercontent.com/Duke486/PixAP/main/docs/icon.png",
-      "size": 18336024
+      "size": 29896885
     },
     {
       "name": "Swiftlili",
@@ -153,12 +153,12 @@
       "bundleIdentifier": "com.swiftpili.app",
       "developerName": "haikiseven",
       "version": "1.1.0",
-      "versionDate": "2026-12-21",
-      "versionDescription": "SwiftPili 1.1.0-rc3（原生第三方B站，SponsorBlock/AI总结/离线下载，iPhone Duo 适配，iOS 27.1 SDK）",
-      "downloadURL": "https://github.com/haikiseven/SwiftPili/releases/download/v1.1.0-rc3/SwiftPili-v1.1.0-rc3.ipa",
+      "versionDate": "2026-12-24",
+      "versionDescription": "SwiftPili 1.1.0-rc4 build 49（原生第三方B站，SponsorBlock/AI总结/离线下载，iPhone Duo 适配，iOS 27.1 SDK）",
+      "downloadURL": "https://github.com/haikiseven/SwiftPili/releases/download/v1.1.0-rc4/SwiftPili-v1.1.0-rc4.ipa",
       "localizedDescription": "SwiftPili，未签名 IPA，全能签覆盖安装保留数据。",
       "iconURL": "https://raw.githubusercontent.com/haikiseven/SwiftPili/main/docs/images/app-icon.png",
-      "size": 70859111,
+      "size": 71287794,
       "type": 1
     }
   ]

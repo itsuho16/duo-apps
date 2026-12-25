@@ -160,6 +160,18 @@
       "iconURL": "https://raw.githubusercontent.com/haikiseven/SwiftPili/main/docs/images/app-icon.png",
       "size": 71287794,
       "type": 1
+    },
+    {
+      "name": "HDManager",
+      "bundleIdentifier": "mumu.pduola.HDManager",
+      "developerName": "hseons",
+      "version": "0.7.3",
+      "versionDate": "2026-12-23",
+      "versionDescription": "HDManager 0.7.3（iOS 27.2 SDK，hotd0g 沙盒逃逸，清各 App 缓存/备份数据）",
+      "downloadURL": "https://github.com/hseons/HDManager/releases/download/v0.7.3/HDmanager-0.7.3.ipa",
+      "localizedDescription": "开源 App 数据管理/缓存清理，中文界面。清缓存前看清目录，误删可能丢登录状态。未签名 IPA，全能签覆盖安装保留数据。",
+      "size": 1866518,
+      "type": 1
     }
   ]
 }

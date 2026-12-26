@@ -116,24 +116,24 @@
     {
       "name": "PixAP",
       "bundleIdentifier": "com.duke486.pixez.ipad",
-      "version": "3.0.1",
-      "versionDate": "2026-12-24",
-      "versionDescription": "PixAP 3.0.1，iOS 27.2 SDK 编译，iPhone Duo 全屏。节日装饰、小说批量段落翻译升级、评论按发言者/关键词屏蔽，修复转场与榜单排序等问题。",
-      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.1/PixAP-iOS.ipa",
+      "version": "3.0.2",
+      "versionDate": "2026-12-25",
+      "versionDescription": "PixAP 3.0.2，iOS 27.2 SDK 编译，iPhone Duo 全屏。订阅清单（标签+作者组合、多条件筛选）、智能过滤（垃圾/攻击性评论过滤、可选 AI 引擎）、备份含订阅清单与历史合并导入导出，修复 Pixivision 图片加载等问题。",
+      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.2/PixAP-iOS.ipa",
       "localizedDescription": "开源 Pixiv 第三方客户端，适配 iPhone Duo。",
       "iconURL": "https://raw.githubusercontent.com/Duke486/PixAP/main/docs/icon.png",
-      "size": 29896885
+      "size": 31478586
     },
     {
       "name": "Swiftlili",
       "bundleIdentifier": "life.vae.Swiftlili",
       "developerName": "un1dea",
-      "version": "2.1.2",
-      "versionDate": "2026-12-22",
-      "versionDescription": "Swiftlili 2.1.2（原生第三方B站，iPhone Duo 全屏，iOS 27.3 SDK）。弹幕点赞/复制、高赞火焰、继续观看、Duo 视频页布局优化。",
-      "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.1.2/Swiftlili-2.1.2-iOS.ipa",
+      "version": "2.2.0",
+      "versionDate": "2026-12-25",
+      "versionDescription": "Swiftlili 2.2.0（原生第三方B站，iPhone Duo 全屏，iOS 27.3 SDK）。视频章节分段/跳转、评分投票互动卡片、iOS 番剧首页与详情页重新设计、列表封面重新设计，修复重试无反应/横屏标签栏压画面等问题。",
+      "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.2.0/Swiftlili-2.2.0-iOS.ipa",
       "localizedDescription": "Swiftlili，未签名 IPA，全能签覆盖安装保留数据。",
-      "size": 7897404,
+      "size": 8083219,
       "type": 1
     },
     {

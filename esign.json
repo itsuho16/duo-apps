@@ -104,24 +104,24 @@
     {
       "name": "PixAP",
       "bundleIdentifier": "com.duke486.pixez.ipad",
-      "version": "3.0.2",
-      "versionDate": "2026-12-25",
-      "versionDescription": "PixAP 3.0.2，iOS 27.2 SDK 编译，iPhone Duo 全屏。订阅清单（标签+作者组合、多条件筛选）、智能过滤（垃圾/攻击性评论过滤、可选 AI 引擎）、备份含订阅清单与历史合并导入导出，修复 Pixivision 图片加载等问题。",
-      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.2/PixAP-iOS.ipa",
+      "version": "3.0.3",
+      "versionDate": "2026-12-27",
+      "versionDescription": "PixAP 3.0.3，iOS 27.2 SDK 编译，iPhone Duo 全屏。大图分享改回单点直达、评论区点头像进画师主页、订阅清单拖拽排序、清空历史加确认，修复小说阅读器进度与注音、多 AI 翻译隔离等问题。",
+      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.3/PixAP-iOS.ipa",
       "localizedDescription": "开源 Pixiv 第三方客户端，适配 iPhone Duo。",
       "iconURL": "https://raw.githubusercontent.com/Duke486/PixAP/main/docs/icon.png",
-      "size": 31478586
+      "size": 31751580
     },
     {
       "name": "Swiftlili",
       "bundleIdentifier": "life.vae.Swiftlili",
       "developerName": "un1dea",
-      "version": "2.2.0",
-      "versionDate": "2026-12-25",
-      "versionDescription": "Swiftlili 2.2.0（原生第三方B站，iPhone Duo 全屏，iOS 27.3 SDK）。视频章节分段/跳转、评分投票互动卡片、iOS 番剧首页与详情页重新设计、列表封面重新设计，修复重试无反应/横屏标签栏压画面等问题。",
-      "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.2.0/Swiftlili-2.2.0-iOS.ipa",
+      "version": "2.2.1",
+      "versionDate": "2026-12-28",
+      "versionDescription": "Swiftlili 2.2.1（原生第三方B站，iPhone Duo 全屏，iOS 27.3 SDK）。“热门”改为“榜单”（综合热门/每周必看/入站必刷/排行榜等）、搜索新增影视分类、历史记录可删单条、iOS 首页新增正在直播。",
+      "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.2.1/Swiftlili-2.2.1-iOS.ipa",
       "localizedDescription": "Swiftlili，未签名 IPA，全能签覆盖安装保留数据。",
-      "size": 8083219,
+      "size": 8395416,
       "type": 1
     },
     {
@@ -141,12 +141,12 @@
       "bundleIdentifier": "com.swiftpili.app",
       "developerName": "haikiseven",
       "version": "1.1.0",
-      "versionDate": "2026-12-24",
-      "versionDescription": "SwiftPili 1.1.0-rc4 build 49（原生第三方B站，SponsorBlock/AI总结/离线下载，iPhone Duo 适配，iOS 27.1 SDK）",
-      "downloadURL": "https://github.com/haikiseven/SwiftPili/releases/download/v1.1.0-rc4/SwiftPili-v1.1.0-rc4.ipa",
+      "versionDate": "2026-12-27",
+      "versionDescription": "SwiftPili 1.1.0 正式版 build 50（原生第三方B站，iPhone Duo 适配，iOS 27.1 SDK）。主要页面迁移原生 UIKit 适配 Duo 折叠屏，新增全部/自由复制、播放器投票评分卡片与音量增强、离线自动缓存、课程/合集订阅与观看统计。版本号与 rc4 同为 1.1.0，全能签可能不提示更新，需手动点更新/覆盖安装。",
+      "downloadURL": "https://github.com/haikiseven/SwiftPili/releases/download/v1.1.0/SwiftPili-v1.1.0.ipa",
       "localizedDescription": "SwiftPili，未签名 IPA，全能签覆盖安装保留数据。",
       "iconURL": "https://raw.githubusercontent.com/haikiseven/SwiftPili/main/docs/images/app-icon.png",
-      "size": 71287794,
+      "size": 71686403,
       "type": 1
     }
   ]

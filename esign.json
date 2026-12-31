@@ -31,13 +31,13 @@
     {
       "name": "Hana",
       "bundleIdentifier": "sh.celia.hana",
-      "developerName": "celia-sh (Duo build by itsuho16)",
-      "version": "1.1.0",
-      "versionDate": "2026-12-30",
-      "versionDescription": "Hana 1.1.0（iPhone Duo 适配/全屏构建，修复 hanimeone.me data-src 解析）",
-      "downloadURL": "https://github.com/itsuho16/Hana/releases/download/duo-build-5/Hana-iOS-1.1.0-45-unsigned.ipa",
+      "developerName": "celia-sh",
+      "version": "1.2.0",
+      "versionDate": "2027-01-01",
+      "versionDescription": "Hana 1.2.0（官方支持 iPhone Duo，内/外屏分别排版）",
+      "downloadURL": "https://github.com/celia-sh/hana/releases/download/v1.2.0/Hana-iOS-1.2.0-84-unsigned.ipa",
       "localizedDescription": "Hana，未签名 IPA，全能签覆盖安装保留数据。",
-      "size": 8269682,
+      "size": 8292933,
       "type": 1
     },
     {

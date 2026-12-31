@@ -104,24 +104,24 @@
     {
       "name": "PixAP",
       "bundleIdentifier": "com.duke486.pixez.ipad",
-      "version": "3.0.3",
-      "versionDate": "2026-12-27",
-      "versionDescription": "PixAP 3.0.3，iOS 27.2 SDK 编译，iPhone Duo 全屏。大图分享改回单点直达、评论区点头像进画师主页、订阅清单拖拽排序、清空历史加确认，修复小说阅读器进度与注音、多 AI 翻译隔离等问题。",
-      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.3/PixAP-iOS.ipa",
+      "version": "3.0.4",
+      "versionDate": "2026-12-30",
+      "versionDescription": "PixAP 3.0.4，iOS 27.2 SDK 编译，iPhone Duo 全屏。桌面小组件支持长按单独切换来源（推荐/排行/关注），新增小组件设置分区与隐藏文字开关，修复侧载载入与小号文字截断等问题。",
+      "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.4/PixAP-iOS.ipa",
       "localizedDescription": "开源 Pixiv 第三方客户端，适配 iPhone Duo。",
       "iconURL": "https://raw.githubusercontent.com/Duke486/PixAP/main/docs/icon.png",
-      "size": 31751580
+      "size": 31854532
     },
     {
       "name": "Swiftlili",
       "bundleIdentifier": "life.vae.Swiftlili",
       "developerName": "un1dea",
-      "version": "2.2.1",
-      "versionDate": "2026-12-28",
-      "versionDescription": "Swiftlili 2.2.1（原生第三方B站，iPhone Duo 全屏，iOS 27.3 SDK）。“热门”改为“榜单”（综合热门/每周必看/入站必刷/排行榜等）、搜索新增影视分类、历史记录可删单条、iOS 首页新增正在直播。",
-      "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.2.1/Swiftlili-2.2.1-iOS.ipa",
+      "version": "2.2.3",
+      "versionDate": "2026-12-31",
+      "versionDescription": "Swiftlili 2.2.3（原生第三方B站，iPhone Duo 全屏，iOS 27.3 SDK）。含 2.2.2 大更新：消息中心、专栏/图文、发动态、收藏夹管理、追番、直播弹幕表情、传统风格控制栏、定时关闭等；2.2.3 新增「关于」页，修复 HDR 相关问题。",
+      "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.2.3/Swiftlili-2.2.3-iOS.ipa",
       "localizedDescription": "Swiftlili，未签名 IPA，全能签覆盖安装保留数据。",
-      "size": 8395416,
+      "size": 10975961,
       "type": 1
     },
     {
